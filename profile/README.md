@@ -1,19 +1,29 @@
-# James AI Engineering Lab
+# J² Intelligence — AI Engineering Lab
 
-James AI Engineering Lab is a personal AI engineering lab focused on
-building reusable **self-hosted AI infrastructure** and real-world AI
-systems across robotics and embedded engineering.
+> **Engineering Intelligence into Reality**
 
-The goal is simple:
+J² Intelligence is an independent AI engineering studio focused on
+building reusable AI infrastructure and intelligent systems across
+Physical AI and Digital AI.
 
-> **Build AI infrastructure once, then reuse it across domain
-> applications.**
+Our engineering vision is to transform artificial intelligence into
+practical, reliable, and continuously improving real-world systems.
 
-Applications use a reusable agent platform and standardized inference
-services while remaining independent from concrete agent runtimes, model
-implementations, GPU runtime details, and model-serving frameworks.
+Our core engineering directions are:
 
+- **Physical AI** — Robotics, embodied intelligence, autonomous
+  experimentation, and AI-assisted optimization.
+- **Digital AI** — Agentic AI platforms, reusable AI infrastructure,
+  intelligent applications, and workflow automation.
 
+Our engineering philosophy is simple:
+
+> **Build AI infrastructure once, then reuse it across domain applications.**
+
+We combine human-led engineering strategy with AI-assisted development,
+structured engineering governance, and evidence-driven validation.
+
+Founded on December 2, 2026.
 
 ## 01 — Overall Engineering Portfolio
 
@@ -21,7 +31,7 @@ implementations, GPU runtime details, and model-serving frameworks.
 
 ## 02 — Agentic AI Platform Architecture
 
-![James AI Engineering Lab Architecture](assets/james-ai-engineering-lab-architecture.png)
+![J² Intelligence AI Engineering Lab Architecture](assets/james-ai-engineering-lab-architecture.png)
 
 ## 03 — Physical AI Robotics Architecture
 
