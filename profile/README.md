@@ -1,5 +1,7 @@
 # J² Intelligence — AI Engineering Lab
 
+![J² Intelligence](assets/J2_LOGO_FULL.png)
+
 > **Engineering Intelligence into Reality**
 
 J² Intelligence is an independent AI engineering studio focused on
