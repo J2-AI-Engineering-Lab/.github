@@ -2,8 +2,6 @@
 
 ![J² Intelligence](assets/J2_LOGO_FULL.png)
 
-> **Engineering Intelligence into Reality**
-
 J² Intelligence is an independent AI engineering studio focused on
 building reusable AI infrastructure and intelligent systems across
 Physical AI and Digital AI.
@@ -27,19 +25,25 @@ structured engineering governance, and evidence-driven validation.
 
 Founded on December 2, 2026.
 
-## 01 — Overall Engineering Portfolio
+## 01 — Brand Identity & Philosophy
+
+![J² Intelligence Brand Design Rationale](assets/J2_LOGO_DESIGN_RATIONALE.png)
+
+**Connected Intelligence — Perceive. Reason. Act.**
+
+## 02 — Overall Engineering Portfolio
 
 ![Engineering Capabilities & Showcases](assets/engineering-showcases.png)
 
-## 02 — Agentic AI Platform Architecture
+## 03 — Agentic AI Platform Architecture
 
 ![J² Intelligence AI Engineering Lab Architecture](assets/james-ai-engineering-lab-architecture.png)
 
-## 03 — Physical AI Robotics Architecture
+## 04 — Physical AI Robotics Architecture
 
 *ROS 2 / NVIDIA Isaac Sim — Architecture & Showcase coming later.*
 
-## 04 — Technical Overview
+## 05 — Technical Overview
 
 ## Focus Areas
 
